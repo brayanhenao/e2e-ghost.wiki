@@ -24,5 +24,5 @@
 ### Contras
  - Alta dependencia de paquetes: es necesario adicional a la NodeJS (para su versión `kraken-node`) tener instalados Java, y Appium, adicional a las configuraciones a ADB (Android Debug Bridge) para las pruebas E2E en android ( A pesar de que para este caso no se utilizan )
  - Poca Documentación: No existe claridad en las versiones que Java y Appium deben ser instaladas. Además apesar de seguir las instrucciones, existen problemas para ejecutarlo en versiones resientes de macOS (Monterrey). Por otro lado las caracteristicas de la herramienta tampoco tienen explicaciones profundas para entender facilmente su uso
- - 
+ 
 
