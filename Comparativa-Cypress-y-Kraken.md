@@ -20,9 +20,13 @@
 ## Kraken
 
 ### Pros
- -  Soporta Gherkin con lo cual es facilmente migrable (parcialmente) a otras herramientas como Cucumber
+- Javascript friendly: ya que se ejecuta 100% en javascript con NodeJS es facil de entender cuando se tiene dominio del lenguaje.
+- Soporta Gherkin con lo cual es facilmente migrable (parcialmente) a otras herramientas como Cucumber.
+- Selectores: la interacción con el DOM se hace mediante query selectors faciles de entender ya que se inspiran en JQuery
+- Page objects: Mediante el uso de page-objects se puede separar y organizar los métodos usados en los steps.
 ### Contras
- - Alta dependencia de paquetes: es necesario adicional a la NodeJS (para su versión `kraken-node`) tener instalados Java, y Appium, adicional a las configuraciones a ADB (Android Debug Bridge) para las pruebas E2E en android ( A pesar de que para este caso no se utilizan )
- - Poca Documentación: No existe claridad en las versiones que Java y Appium deben ser instaladas. Además apesar de seguir las instrucciones, existen problemas para ejecutarlo en versiones resientes de macOS (Monterrey). Por otro lado las caracteristicas de la herramienta tampoco tienen explicaciones profundas para entender facilmente su uso
+- Alta dependencia de paquetes: es necesario adicional a la NodeJS (para su versión `kraken-node`) tener instalados Java, y Appium, adicional a las configuraciones a ADB (Android Debug Bridge) para las pruebas E2E en android ( A pesar de que para este caso no se utilizan ).
+- Poca Documentación: No existe claridad en las versiones que Java y Appium deben ser instaladas. Además apesar de seguir las instrucciones, existen problemas para ejecutarlo en versiones resientes de macOS (Monterrey). Por otro lado las caracteristicas de la herramienta tampoco tienen explicaciones profundas para entender facilmente su uso.
+- Carece de una función similar a las "Suite" de tests (ejecución de un conjunto de tests) ya que aunque se ejecutan todos los features, el output y los resultados se presentan por cada ejecución de los feature, no una ejecución general tipo: 19 Features ejecutados, 17 Success, 2 Failures.
  
 
